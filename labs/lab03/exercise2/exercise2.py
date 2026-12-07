@@ -2,7 +2,6 @@
 
 def find_station(station_list, station):
     for i in range(len(station_list)):
-        a = station_list[i]
         if station_list[i] == station:
             return i
     return -1
@@ -15,6 +14,4 @@ def count_stops(station_list, start, end):
         return -1
     else:
         return end_pos - start_pos
-
-stations = ["Central", "Marina", "Bukit", "Orchard", "Sentosa"]
 

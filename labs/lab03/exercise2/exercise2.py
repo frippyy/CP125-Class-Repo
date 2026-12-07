@@ -1,6 +1,6 @@
 # Lab 03 Exercise 2: Subway Station Hop Counter
 
-def find_station(station, station_list):
+def find_station(station_list, station):
     for i in range(len(station_list)):
         a = station_list[i]
         if station_list[i] == station:
@@ -8,8 +8,8 @@ def find_station(station, station_list):
     return -1
 
 def count_stops(station_list, start, end):
-    start_pos = find_station(start, station_list)
-    end_pos = find_station(end, station_list)
+    start_pos = find_station(station_list, start)
+    end_pos = find_station(station_list, end)
 
     if start_pos == -1 or end_pos == -1:
         return -1
@@ -18,4 +18,3 @@ def count_stops(station_list, start, end):
 
 stations = ["Central", "Marina", "Bukit", "Orchard", "Sentosa"]
 
-print(find_station("Central", stations))
